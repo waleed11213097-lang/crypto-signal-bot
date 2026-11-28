@@ -13,6 +13,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install requests pandas
-      - env:
+      - env:      - run: sed -i 's|https://binance.vision|https://binance.vision|g' bot.py
+
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python bot.py
